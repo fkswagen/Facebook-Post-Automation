@@ -101,14 +101,28 @@ The workflow expects a sheet with these columns:
    HomestayPost.json
    ```
 
-5. Create the required credentials inside n8n:
+5. Replace the public placeholders in the imported workflow before running it:
+
+| Placeholder | What to replace it with |
+| --- | --- |
+| `YOUR_GOOGLE_SHEET_ID` | Your Google Sheets document ID |
+| `YOUR_GOOGLE_DRIVE_FOLDER_ID` | The parent Google Drive folder used for image lookup |
+| `YOUR_FACEBOOK_PAGE_ID` | Your Facebook page ID |
+| `YOUR_CONTACT_PHONE` | Your public contact phone number |
+| `YOUR_PRIMARY_PAGE` | Your main Facebook page path or username |
+| `YOUR_SECONDARY_PAGE` | Your secondary Facebook page path or username |
+| `YOUR_BUSINESS_NAME` | Your business name |
+| `YOUR_PROVINCE` | Your province or area |
+| `YOUR_LOCATION` | The location line appended to the generated caption |
+
+6. Create the required credentials inside n8n:
 
 - `Google Sheets OAuth2 API`
 - `Google Drive OAuth2 API`
 - `Facebook Graph API`
 - `OpenRouter API`
 
-6. Reconnect the imported nodes to your own credentials before running the workflow.
+7. Reconnect the imported nodes to your own credentials before running the workflow.
 
 ## Usage
 

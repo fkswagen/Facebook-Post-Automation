@@ -231,7 +231,7 @@
             "parameter": [
               {
                 "name": "message",
-                "value": "={{ $('Get row(s) in sheet').item.json.caption }}\n\nPhone: {{ $('Edit Fields').item.json.Tel }}\nFacebook Page 1: {{ $('Edit Fields').item.json['Facebook Page Primary'] }}\nFacebook Page 2: {{ $('Edit Fields').item.json['Facebook Page Secondary'] }}\n\n{{ $('Edit Fields').item.json.hashtage }}"
+                "value": "={{ $('Get row(s) in sheet').item.json.caption }}\n\nPhone: {{ $('Edit Fields').item.json.Tel }}\nFacebook Page 1: {{ $('Edit Fields').item.json['Facebook Page Primary'] }}\nFacebook Page 2: {{ $('Edit Fields').item.json['Facebook Page Secondary'] }}\n\n{{ $('Edit Fields').item.json.hashtags }}"
               },
               {
                 "name": "attached_media",
@@ -385,7 +385,7 @@
             },
             {
               "id": "1fab9f9e-1e21-4eb9-bc4a-fbf5588c28a2",
-              "name": "hashtage",
+              "name": "hashtags",
                 "value": "#yourbrand #homestay #travel #nature #thailand",
               "type": "string"
             }
